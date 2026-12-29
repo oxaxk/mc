@@ -19,7 +19,7 @@ export default function KontaktPage() {
     <div className="min-h-screen bg-[var(--page-bg)] pb-20 text-[color:var(--page-fg)] md:pb-0">
       <Header />
       <main className="pt-24 md:pt-28">
-        <ContactSection />
+        <ContactSection asPage />
       </main>
       <StickyCTA />
       <Footer />

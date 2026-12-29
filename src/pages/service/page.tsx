@@ -68,7 +68,7 @@ export default function ServicePage() {
                 <p className="text-xs tracking-[0.22em] uppercase mb-4 text-[color:var(--accent-solid)]">
                   {service.eyebrow}
                 </p>
-                <h1 className="text-4xl sm:text-5xl lg:text-[3.15rem] font-semibold leading-tight text-[color:var(--page-fg)]">
+                <h1 className="text-4xl sm:text-5xl lg:text-[3.15rem] font-semibold leading-tight hyphens-auto break-words text-[color:var(--page-fg)]">
                   {service.title}
                 </h1>
                 <p className="mt-5 text-base sm:text-lg leading-relaxed text-[color:var(--page-fg)]/85 max-w-2xl">

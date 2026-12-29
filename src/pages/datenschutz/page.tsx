@@ -7,11 +7,11 @@ export default function Datenschutz() {
       <Header />
       <main className="max-w-4xl mx-auto px-6 pt-28 pb-16 md:pt-32">
         <div className="rounded-2xl border border-[rgba(15,23,42,0.14)] dark:border-white/10 bg-[var(--card-glass)] shadow-[0_18px_50px_rgba(15,23,42,0.18)] p-8 lg:p-12">
-          <h1 className="text-3xl md:text-4xl font-semibold mb-8 text-[color:var(--page-fg)]">
+          <h1 className="text-3xl md:text-4xl font-semibold mb-8 hyphens-auto break-words text-[color:var(--page-fg)]">
             Datenschutzerklärung
           </h1>
 
-          <div className="prose prose-lg max-w-none prose-headings:text-[color:var(--page-fg)] prose-p:text-[color:var(--page-fg)] prose-li:text-[color:var(--page-fg)] prose-strong:text-[color:var(--page-fg)] prose-a:text-[#0F3D8C] dark:prose-a:text-[#22d3ee] prose-a:underline hover:prose-a:no-underline">
+          <div className="prose prose-lg max-w-none break-words hyphens-auto prose-headings:text-[color:var(--page-fg)] prose-p:text-[color:var(--page-fg)] prose-li:text-[color:var(--page-fg)] prose-strong:text-[color:var(--page-fg)] prose-a:text-[#0F3D8C] dark:prose-a:text-[#22d3ee] prose-a:underline hover:prose-a:no-underline">
             <h2 className="text-2xl font-semibold mb-4">1. Verantwortlicher</h2>
             <p className="mb-4">
               Verantwortlich für die Datenverarbeitung auf dieser Website ist:

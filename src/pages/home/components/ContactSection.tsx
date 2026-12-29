@@ -3,7 +3,8 @@ import { Mail, Phone } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import Button from '../../../components/base/Button';
 
-export default function ContactSection() {
+export default function ContactSection({ asPage = false }: { asPage?: boolean }) {
+  const Heading: 'h1' | 'h2' = asPage ? 'h1' : 'h2';
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitStatus, setSubmitStatus] = useState<'idle' | 'success' | 'error'>('idle');
 
@@ -54,9 +55,9 @@ export default function ContactSection() {
   return (
     <section id="kontakt" className="py-20 bg-[var(--page-bg)] text-[color:var(--page-fg-solid)]">
       <div className="max-w-5xl mx-auto px-6">
-        <h2 className="text-3xl md:text-4xl font-semibold mb-4 text-center text-[color:var(--page-fg-solid)]">
+        <Heading className="text-3xl md:text-4xl font-semibold mb-4 text-center text-[color:var(--page-fg-solid)]">
           Kontakt &amp; Anfrage
-        </h2>
+        </Heading>
 
         <p className="text-base md:text-lg mb-6 text-center text-[color:var(--page-fg-80)]">
           Starten Sie mit einer Anfrage. Wir prüfen Ihr Objekt, klären Umfang und Intervalle

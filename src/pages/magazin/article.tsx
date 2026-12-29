@@ -47,7 +47,7 @@ export default function MagazinArticlePage() {
               <p className="mt-6 text-xs uppercase tracking-[0.22em] text-[color:var(--accent-solid)]">
                 {post.category}
               </p>
-              <h1 className="mt-4 text-balance text-4xl font-semibold leading-tight sm:text-5xl lg:text-6xl">
+              <h1 className="mt-4 text-balance text-4xl font-semibold leading-tight hyphens-auto break-words sm:text-5xl lg:text-6xl">
                 {post.title}
               </h1>
               <p className="mt-6 max-w-3xl text-lg leading-8 text-[color:var(--page-fg)]/80">{post.description}</p>
@@ -103,7 +103,7 @@ export default function MagazinArticlePage() {
               <div className="space-y-8">
                 {post.sections.map((section) => (
                   <section key={section.heading} className="rounded-[1.6rem] border border-[rgba(15,23,42,0.10)] bg-[var(--section-glass)] p-6 sm:p-8">
-                    <h2 className="text-2xl font-semibold leading-tight">{section.heading}</h2>
+                    <h2 className="text-2xl font-semibold leading-tight hyphens-auto break-words">{section.heading}</h2>
                     <p className="mt-4 text-base leading-8 text-[color:var(--page-fg)]/80">{section.body}</p>
                   </section>
                 ))}
