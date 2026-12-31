@@ -33,7 +33,7 @@ export default function ServicesSection() {
               <p className="mb-3 text-xs tracking-[0.22em] uppercase text-[color:var(--accent-solid)]">
                 Leistungen &amp; Reinigungsbereiche
               </p>
-              <h2 className="text-balance text-3xl font-semibold leading-tight text-[color:var(--page-fg)] sm:text-4xl lg:text-5xl">
+              <h2 className="text-balance text-3xl font-semibold leading-tight hyphens-auto break-words [overflow-wrap:anywhere] text-[color:var(--page-fg)] sm:text-4xl lg:text-5xl">
                 Reinigungsleistungen in Berlin, sauber geplant statt improvisiert.
               </h2>
             </div>

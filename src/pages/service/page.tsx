@@ -44,6 +44,7 @@ export default function ServicePage() {
   const relatedServices = service.related
     .map((relatedSlug) => getServicePage(relatedSlug))
     .filter(Boolean);
+  const displayTitle = service.title.replace('Treppenhausreinigung', 'Treppenhaus\u00adreinigung');
 
   return (
     <div className="min-h-screen pb-20 md:pb-0 bg-[var(--page-bg)] text-[color:var(--page-fg)]">
@@ -51,7 +52,7 @@ export default function ServicePage() {
       <main>
         <section className="pt-36 md:pt-44 pb-16 bg-[var(--page-bg)]">
           <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="grid gap-10 lg:grid-cols-[0.92fr_1.08fr] lg:items-center">
+            <div className="grid grid-cols-[minmax(0,1fr)] gap-10 lg:grid-cols-[minmax(0,0.92fr)_minmax(0,1.08fr)] lg:items-center">
               <div className="relative aspect-[4/3] overflow-hidden rounded-[2rem] border border-[rgba(var(--accent),0.24)] bg-[rgba(var(--accent),0.08)] shadow-[0_28px_80px_rgba(15,23,42,0.18)] md:aspect-[5/4] lg:aspect-[4/5]">
                 <img
                   src={service.heroImage}
@@ -64,12 +65,12 @@ export default function ServicePage() {
                 />
               </div>
 
-              <div>
+              <div className="min-w-0">
                 <p className="text-xs tracking-[0.22em] uppercase mb-4 text-[color:var(--accent-solid)]">
                   {service.eyebrow}
                 </p>
-                <h1 className="text-4xl sm:text-5xl lg:text-[3.15rem] font-semibold leading-tight hyphens-auto break-words text-[color:var(--page-fg)]">
-                  {service.title}
+                <h1 className="text-4xl sm:text-5xl lg:text-[3.15rem] font-semibold leading-tight hyphens-auto break-words [overflow-wrap:anywhere] text-[color:var(--page-fg)]">
+                  {displayTitle}
                 </h1>
                 <p className="mt-5 text-base sm:text-lg leading-relaxed text-[color:var(--page-fg)]/85 max-w-2xl">
                   {service.summary}
@@ -113,13 +114,13 @@ export default function ServicePage() {
 
         <section className="py-16 bg-[var(--section-glass)]">
           <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="grid gap-8 lg:grid-cols-[0.75fr_1.25fr]">
-              <div>
+            <div className="grid grid-cols-[minmax(0,1fr)] gap-8 lg:grid-cols-[minmax(0,0.75fr)_minmax(0,1.25fr)]">
+              <div className="min-w-0">
                 <p className="text-xs tracking-[0.22em] uppercase mb-3 text-[color:var(--accent-solid)]">
                   Fragen zur Leistung
                 </p>
-                <h2 className="text-3xl md:text-4xl font-semibold text-[color:var(--page-fg)]">
-                  Häufige Fragen zu {service.title}
+                <h2 className="text-3xl md:text-4xl font-semibold hyphens-auto break-words [overflow-wrap:anywhere] text-[color:var(--page-fg)]">
+                  Häufige Fragen zu {displayTitle}
                 </h2>
               </div>
               <div className="space-y-4">

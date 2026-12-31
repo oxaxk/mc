@@ -36,7 +36,7 @@ const TeamSection = () => {
             <p className="text-xs tracking-[0.22em] uppercase mb-3 text-[color:var(--accent-solid)]">
               Einblicke in unsere Arbeit
             </p>
-            <h2 className="text-3xl md:text-4xl font-semibold mb-0 leading-tight text-[color:var(--page-fg)]">
+            <h2 className="text-3xl md:text-4xl font-semibold mb-0 leading-tight hyphens-auto break-words [overflow-wrap:anywhere] text-[color:var(--page-fg)]">
               Bilder aus unseren Reinigungsprojekten
             </h2>
           </div>
